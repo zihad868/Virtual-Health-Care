@@ -2,7 +2,7 @@
   "private": true,
   "scripts": {
     "prod": "gulp --production",
-    "dev": "node init && gulp watch"
+    "dev": "gulp watch"
   },
   "devDependencies": {
     "bootstrap-sass": "^3.3.7",
